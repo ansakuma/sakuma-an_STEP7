@@ -58,7 +58,7 @@ JOIN
 GROUP BY 
     users.id
 ORDER BY 
-    '総購入金額' DESC
+    `総購入金額` DESC
 LIMIT 1;
 --設問10
 SELECT 
